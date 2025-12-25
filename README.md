@@ -1,6 +1,6 @@
 Desafío – Mi Repertorio
-Autor
 
+Autor:
 Celeste Nicole Lluen Delgado
 
 Descripción
@@ -21,7 +21,8 @@ File System (fs)
 
 Visual Studio Code
 
-Estructura del proyecto
+Estructura del proyecto:
+
 Mi_Repertorio_Celeste_Lluen/
 ├── index.js
 ├── repertorio.json
